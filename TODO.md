@@ -1,0 +1,29 @@
+# Introduction
+Below is a list of features which are yet to be added to WaffleOS and could be worked on.
+
+---
+
+# 🔴 High Importance
+
+- Revamp Keyboard Input
+  - Improve keyboard input to use a more typical `scanf()` implementation
+
+---
+
+# 🟠 Medium Importance
+
+- Standardise VGA Palette Initialisation
+- Fix Filesystem Issues
+
+---
+
+# 🟡 Low Importance
+
+- Introduce User Space Code
+
+---
+
+# 🔵 Long-Term / Dependent Features
+These are features which are either dependent on other features to be added first, or aren't necessary until WaffleOS is more developed.
+
+- GPU Acceleration
