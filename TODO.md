@@ -7,10 +7,10 @@ This document outlines a list of features which are yet to be added to WaffleOS 
 - Revamp Keyboard Input
   - Improve keyboard input to use a more typical `scanf()` implementation
 - Expand Minimal Standard Library
-  - ´fgets()´
-  - ´atoi() / strtol()´
-  - ´strtok()´
-  - ´errno´
+  - `fgets()`
+  - `atoi() / strtol()`
+  - `strtok()`
+  - `errno`
 ---
 
 # 🟠 Medium Importance
