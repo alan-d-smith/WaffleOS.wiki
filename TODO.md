@@ -1,5 +1,4 @@
-# Introduction
-Below is a list of features which are yet to be added to WaffleOS and could be worked on.
+This document outlines a list of features which are yet to be added to WaffleOS and could be worked on, organised by their priority.
 
 ---
 
