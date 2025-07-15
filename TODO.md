@@ -25,6 +25,7 @@ This document outlines a list of features which are yet to be added to WaffleOS 
 # 🟡 Low Importance
 
 - Introduce User Space Code
+- `flock()`
 
 ---
 
