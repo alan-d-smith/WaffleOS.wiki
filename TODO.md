@@ -18,6 +18,7 @@ This document outlines a list of features which are yet to be added to WaffleOS 
 
 - Standardise VGA Palette Initialisation
 - Fix Filesystem Issues
+- Implement Paging
 
 ---
 
