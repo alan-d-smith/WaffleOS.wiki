@@ -9,6 +9,7 @@ This document outlines a list of features which are yet to be added to WaffleOS 
 - Expand Minimal Standard Library
   - `fgets() / fgetc() / fscanf()` & `stdin`
   - `fopen() / fclose()`
+  - `fputc() / fputs() / fprintf()`
   - `atoi() / strtol()`
   - `strtok()`
   - `errno`
